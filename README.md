@@ -1,4 +1,4 @@
-# Flood Susceptibility Mapping — Valencia, Spain (GIS–AHP)
+# SNOW — Susceptibility Network for Overflow & Watersheds
 
 Transferability test of a published GIS–AHP urban flood susceptibility
 framework, applied to the Valencia region and validated against the
